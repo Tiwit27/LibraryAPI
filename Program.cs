@@ -14,6 +14,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 builder.Services.AddScoped<AuthorService>();
+builder.Services.AddScoped<BookService>();
 
 builder.Services.AddDbContext<AppDbContext>(options => 
     options.UseNpgsql(

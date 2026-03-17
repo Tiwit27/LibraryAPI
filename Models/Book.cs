@@ -6,5 +6,5 @@ public class Book
     public required string Title { get; set; }
     public int Year { get; set; }
     public int AuthorId { get; set; }
-    public required Author Author { get; set; }
+    public Author Author { get; set; } = null!;
 }
